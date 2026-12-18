@@ -1,0 +1,28 @@
+:root{--fg:#1d1d1f;--muted:#5f6368;--bg:#fff;--card:#f7f8fa;--line:#e3e5e8;--acc:#b3261e;--ours:#fff5e6}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;color:var(--fg);background:var(--bg)}
+header{background:#202124;color:#fff;padding:2.2rem 1rem 1.6rem;text-align:center}
+header h1{margin:0 0 .4rem;font-size:1.9rem;line-height:1.25}
+header .authors{color:#c8c8c8;margin:.3rem 0}
+header .links a{color:#fff;border:1px solid #777;border-radius:4px;padding:.25rem .7rem;margin:.2rem;display:inline-block;text-decoration:none;font-size:.9rem}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);padding:.5rem;text-align:center;z-index:5;font-size:.92rem}
+nav a{margin:0 .55rem;color:var(--muted);text-decoration:none}nav a:hover{color:var(--acc)}
+main{max-width:1180px;margin:0 auto;padding:1rem 1.2rem 3rem}
+h2{border-bottom:2px solid var(--line);padding-bottom:.3rem;margin-top:2.6rem}
+h3{margin:1.6rem 0 .6rem;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.9rem 1rem;margin:0 0 1.1rem;overflow-x:auto}
+.sent{font-family:"Noto Sans Devanagari","Mangal",sans-serif;font-size:1.15rem;margin:.2rem 0 .7rem}
+.sent.small,td.sent{font-size:1.02rem;margin:0}
+table.grid{border-collapse:collapse;width:100%}
+table.grid th,table.grid td{border-bottom:1px solid var(--line);padding:.45rem .5rem;text-align:left;vertical-align:middle}
+table.grid th{font-size:.88rem;color:var(--muted);font-weight:600}
+tr.ours{background:var(--ours)}tr.rec td{color:var(--muted)}
+small{color:var(--muted)}
+audio{width:230px;height:34px;vertical-align:middle}
+.foc,.p1,.p2,.p3,.p4{font-weight:700;border-radius:3px;padding:0 .15em}
+.foc{color:var(--acc);background:#fde7e5}
+.p1{background:#e8f0fe}.p2{background:#c6dafc}.p3{background:#fbd0a8}.p4{background:#f6a4a0}
+sup{font-size:.7em;color:var(--muted);margin-left:1px}
+.note{font-size:.92rem;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:2rem 1rem;border-top:1px solid var(--line)}
+@media(max-width:720px){audio{width:170px}header h1{font-size:1.4rem}}
